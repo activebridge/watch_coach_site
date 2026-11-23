@@ -72,7 +72,7 @@ beta:
 price_h: Start free. Upgrade as you grow.
 popular: Most popular
 per: "/ month"
-price_note: Prices are per coach account. Free for clients. Beta coaches get the first year of PRO free.
+price_note: Prices are per coach account, billed monthly or yearly. Free for clients. Beta coaches get the first year of PRO free.
 watches_h: Works with the watch your client already wears
 devices:
 - name: Garmin
@@ -320,7 +320,7 @@ legal:
       - watch.coach works with watches and platforms made by other companies, such as Garmin, Apple, Amazfit and Google. We are not affiliated with them, and their names are trademarks of their owners. Their availability, terms and the accuracy of their data are outside our control.
     - h: Pricing
       p:
-      - The app is free for clients. Coach plans are Free (1 client at a time, live view only, no workout history), PRO at $9.99 per month (up to 5 clients at the same time) and PRO MAX at $29.99 per month (unlimited clients). The first year of PRO is free only for beta coaches; everyone else pays the prices above.
+      - The app is free for clients. Coach plans are Free (1 client at a time, live view only, no workout history), PRO at $9.99 per month or $99 per year (up to 5 clients at the same time) and PRO MAX at $29.99 per month or $299 per year (unlimited clients). The first year of PRO is free only for beta coaches; everyone else pays the prices above.
       - We will tell you before we charge anything or change a price, and billing details will be shown before you pay.
     - h: Acceptable use
       p:
@@ -366,6 +366,7 @@ plans:
 - name: PRO
   price: "$9.99"
   per: "/ month"
+  year: "or $99 / year · 2 months free"
   features:
   - Up to 5 clients at the same time
   - Pre-workout tips based on the client's condition
@@ -375,6 +376,7 @@ plans:
 - name: PRO MAX
   price: "$29.99"
   per: "/ month"
+  year: "or $299 / year · 2 months free"
   features:
   - Unlimited clients at the same time
   - All features

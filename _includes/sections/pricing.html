@@ -2,5 +2,6 @@
 <div class="plans">{% for p in t.plans %}<div class="price-card{% if p.featured %} featured{% endif %}" data-reveal data-spot>
 {% if p.featured %}<span class="tag solid">{{ t.popular | escape }}</span>{% else %}<span class="tag solid" aria-hidden="true" style="visibility:hidden">&nbsp;</span>{% endif %}<h3>{{ p.name | escape }}</h3>
 <div class="price"><b>{{ p.price | escape }}</b><span>{{ p.per | escape }}</span></div>
+<p class="price-year"{% unless p.year %} aria-hidden="true" style="visibility:hidden"{% endunless %}>{% if p.year %}{{ p.year | escape }}{% else %}&nbsp;{% endif %}</p>
 <ul>{% for x in p.features %}<li>{{ x | escape }}</li>{% endfor %}</ul><a class="btn lg" href="#apply" data-track="cta-price-{{ p.name | downcase | replace: ' ', '-' }}" data-magnetic>{{ t.cta | escape }}</a></div>{% endfor %}</div>
 <p class="pc-note" data-reveal>{{ t.price_note | escape }}</p></div></section>
