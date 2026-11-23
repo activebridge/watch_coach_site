@@ -366,7 +366,7 @@ plans:
 - name: PRO
   price: "$9.99"
   per: "/ month"
-  year: "or $99 / year · 2 months free"
+  year: "or $99 / year"
   features:
   - Up to 5 clients at the same time
   - Pre-workout tips based on the client's condition
@@ -376,7 +376,7 @@ plans:
 - name: PRO MAX
   price: "$29.99"
   per: "/ month"
-  year: "or $299 / year · 2 months free"
+  year: "or $299 / year"
   features:
   - Unlimited clients at the same time
   - All features
