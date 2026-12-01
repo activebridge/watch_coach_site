@@ -27,11 +27,6 @@
     if (!beta.checkValidity()) { beta.reportValidity(); return; }
     send(beta, function () { beta.classList.add("sent"); $("#thanks").scrollIntoView({ behavior: calm ? "auto" : "smooth", block: "center" }); });
   });
-  var copy = $("#copy");
-  if (copy) copy.addEventListener("click", function () {
-    var link = location.origin + location.pathname + "?ref=" + encodeURIComponent(($("#f-email").value || "").split("@")[0]);
-    (navigator.clipboard ? navigator.clipboard.writeText(link) : Promise.resolve()).then(function () { copy.textContent = copy.dataset.done; });
-  });
 
   /* ---------- live heart-rate demo (decorative) ---------- */
   var MAXHR = 190, LIM = [[171, 5], [152, 4], [133, 3], [114, 2], [0, 1]];
