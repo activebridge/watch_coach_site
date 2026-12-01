@@ -7,7 +7,7 @@ nav_cta: Apply for the beta
 h1: See how your client feels — live, from the watch they already wear.
 sub: watch.coach turns your client's Garmin, Apple Watch or Amazfit into a live coaching dashboard on your phone. Free for clients.
 cta: Apply for the beta
-spots: Beta starts soon · 100 spots · 1 year free for beta coaches
+spots: Beta starts soon · 100 spots · free PRO for beta coaches
 pains_h: Sound familiar?
 pains:
 - Is she pushing hard or just coasting?
@@ -65,14 +65,14 @@ trust:
 - Works with the watch they already have.
 beta_h: Become a founding coach.
 beta:
-- 1 year of watch.coach PRO free
+- watch.coach PRO for free
 - Your own promo code — earn a share of every subscription it brings
 - 'Direct line to the founder: your feedback shapes the product'
 - Only 100 spots
 price_h: Start free. Upgrade as you grow.
 popular: Most popular
 per: "/ month"
-price_note: Prices are per coach account, billed monthly or yearly. Free for clients. Beta coaches get the first year of PRO free.
+price_note: Prices are per coach account, billed monthly or yearly. Free for clients. Beta coaches get PRO for free.
 watches_h: Works with the watch your client already wears
 devices:
 - name: Garmin
@@ -152,9 +152,6 @@ stats:
 - "n": 7
   u: " days"
   l: to get a reply
-- "n": 12
-  u: " months"
-  l: of PRO free in the beta
 - "n": 0
   u: ''
   l: chest straps needed
@@ -297,13 +294,13 @@ legal:
   terms:
     title: Terms of service
     desc: 'The rules for using the watch.coach website, beta programme and app: accounts, client consent, pricing and liability.'
-    updated: November 11, 2026
+    updated: December 1, 2026
     intro: These terms apply to the watch.coach website, the beta programme and the watch.coach apps (together, the “Service”). By applying for the beta, creating an account or using the Service you agree to them and to our Privacy policy. If you do not agree, please do not use the Service.
     sections:
     - h: The beta programme
       p:
       - 'The beta is by invitation: we review applications by hand and applying does not guarantee a place. We aim to reply to every application within 7 days. Beta features may change, break or be removed.'
-      - Only beta coaches (the founding coaches) receive the first year of PRO free. The conditions of the promo-code share will be agreed in writing before any payment is made. We may end a beta place if these terms are broken.
+      - Only beta coaches (the founding coaches) receive PRO for free. The conditions of the promo-code share will be agreed in writing before any payment is made. We may end a beta place if these terms are broken.
     - h: Accounts and coaches
       p:
       - Coaches must be adults, give accurate information and keep their login secure. You are responsible for everything that happens under your account.
@@ -320,7 +317,7 @@ legal:
       - watch.coach works with watches and platforms made by other companies, such as Garmin, Apple, Amazfit and Google. We are not affiliated with them, and their names are trademarks of their owners. Their availability, terms and the accuracy of their data are outside our control.
     - h: Pricing
       p:
-      - The app is free for clients. Coach plans are Free (1 client, live view only, no workout history), PRO at $9.99 per month or $99 per year (up to 5 clients at the same time) and PRO MAX at $29.99 per month or $299 per year (unlimited clients). The first year of PRO is free only for beta coaches; everyone else pays the prices above.
+      - The app is free for clients. Coach plans are Free (1 client, live view only, no workout history), PRO at $9.99 per month or $99 per year (up to 5 clients at the same time) and PRO MAX at $29.99 per month or $299 per year (unlimited clients). PRO is free only for beta coaches; everyone else pays the prices above.
       - We will tell you before we charge anything or change a price, and billing details will be shown before you pay.
     - h: Acceptable use
       p:
