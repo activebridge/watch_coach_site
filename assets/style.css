@@ -368,3 +368,33 @@ html.anim .sm-body{height:0}html.anim .sm-meta{opacity:0}
 /* static layout (no JS or reduced motion): the card stays collapsed */
 html:not(.anim) .sm-body,html:not(.anim) .sm-meta{display:none}
 .s-poke{cursor:default;outline:0;-webkit-tap-highlight-color:transparent;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}.s-poke:focus,.s-poke:active,.s-poke:focus-visible{outline:0;box-shadow:none}
+
+/* ---------- guide page ---------- */
+.how-guide{text-align:center;margin-top:28px}
+.guide{padding:calc(var(--hdr) + 72px) 0 96px}
+.g-head{max-width:720px;margin-bottom:40px}.g-head h1{margin-bottom:16px}.g-lead{font-size:1.2rem;color:var(--muted)}
+.g-top{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:16px}
+.g-card{background:var(--raised);border-radius:var(--r);padding:24px 28px}.g-card h2{font-size:1.1rem;margin-bottom:12px}
+.g-card ul,.g-card ol{margin:0;padding-left:1.3em;display:grid;gap:6px;color:var(--muted)}.g-card a{text-underline-offset:3px;text-decoration-color:var(--soft)}.g-card a:hover{color:var(--signal)}
+.g-step{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(24px,5vw,64px);align-items:start;padding:clamp(48px,7vw,80px) 0;border-bottom:1px solid var(--soft);scroll-margin-top:var(--hdr)}
+.g-text{display:grid;gap:14px;justify-items:start}.g-text h2{font-size:clamp(1.4rem,1.1rem + 1.2vw,2rem);margin:0}.g-text>p{color:var(--muted)}
+.g-text .step-n{display:grid;place-items:center;width:44px;height:44px;border-radius:50%;background:var(--signal);color:var(--on-signal);font:700 1rem var(--num)}
+.g-text>.g-ex{background:var(--sunk);border-left:3px solid var(--signal);border-radius:12px;padding:14px 18px;color:var(--ink)}
+.g-watches{list-style:none;margin:6px 0 0;padding:0;display:grid;gap:12px;width:100%}.g-watches li{background:var(--raised);border-radius:16px;padding:16px 20px;display:grid;gap:6px}.g-watches p{color:var(--muted);font-size:.95rem}.g-watches .g-req{font-size:.85rem}.g-watches a{font-weight:600;color:var(--signal);text-underline-offset:3px}
+.g-shots{display:flex;flex-wrap:wrap;gap:20px;justify-content:center;align-items:flex-start}
+.g-shots figure{margin:0;display:grid;gap:10px;justify-items:center}.g-shots figcaption{font-size:.85rem;color:var(--muted);text-align:center}
+.g-phone{width:min(100%,260px)}.g-phone img{border-radius:24px;box-shadow:0 0 0 1px var(--glass-line),0 24px 48px -24px #000}
+.g-phone.g-block{width:min(100%,360px)}.g-block img{border-radius:16px}
+.g-watch{width:min(30%,170px);min-width:130px}.g-watch img{width:100%;height:auto}
+.g-apple-pairing img,.g-apple-poke-en img,.g-apple-poke-uk img{border-radius:30px;box-shadow:0 0 0 6px var(--bar),0 0 0 7px var(--soft);width:calc(100% - 14px);margin-top:7px}
+.g-zepp-pairing img,.g-zepp-connected img{border-radius:50%;box-shadow:0 0 0 6px var(--bar),0 0 0 7px var(--soft);width:calc(100% - 14px);margin-top:7px}
+.g-step:has(.g-phone~.g-phone:not(.g-block)) .g-phone:not(.g-block){width:min(100%,220px)}
+.g-help{max-width:720px;margin:clamp(56px,8vw,96px) auto 0}.g-help h2{font-size:1.6rem;margin-bottom:20px}
+.g-help details{border-bottom:1px solid var(--soft);padding:16px 0}.g-help summary{cursor:pointer;font-weight:600}.g-help details p{color:var(--muted);margin-top:10px}
+.g-mail{margin-top:24px;color:var(--muted)}.g-mail a{text-underline-offset:3px}
+.g-end{text-align:center;margin-top:clamp(56px,8vw,96px);display:grid;gap:16px;justify-items:center}.g-end h2{margin:0}.g-end p{color:var(--muted)}
+@media(max-width:860px){.g-step{grid-template-columns:minmax(0,1fr)}}
+/* six header links: tighter on narrower screens, hidden before they would wrap */
+.nl{white-space:nowrap}
+@media(max-width:1120px){.nav{gap:0}.nl{padding:8px 8px;font-size:.84rem}}
+@media(max-width:960px){.nav{display:none}}
