@@ -1,6 +1,8 @@
 {%- assign t = site.data[page.lang] -%}
 {%- if page.home -%}
   {%- assign ptitle = t.title -%}{%- assign pdesc = t.desc -%}{%- assign path_en = '/' -%}{%- assign path_uk = '/uk/' -%}
+{%- elsif page.guide -%}
+  {%- assign ptitle = t.guide.title -%}{%- assign pdesc = t.guide.desc -%}{%- assign path_en = '/guide/' -%}{%- assign path_uk = '/uk/guide/' -%}
 {%- else -%}
   {%- assign L = t.legal[page.legal] -%}{%- assign ptitle = L.title | append: " — watch.coach" -%}{%- assign pdesc = L.desc -%}
   {%- if page.legal == 'terms' -%}{%- assign path_en = '/terms.html' -%}{%- assign path_uk = '/uk/terms.html' -%}{%- else -%}{%- assign path_en = '/privacy.html' -%}{%- assign path_uk = '/uk/privacy.html' -%}{%- endif -%}

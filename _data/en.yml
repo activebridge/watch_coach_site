@@ -376,3 +376,137 @@ plans:
   - All features
   - Best for group classes and busy coaches
   featured: false
+guide:
+  link: Step-by-step guide
+  path: "/guide/"
+  other_path: "/uk/guide/"
+  nav: Guide
+  title: Getting started with watch.coach — a step-by-step guide for coaches
+  desc: From signing up at app.watch.coach to your first training with your client's live heart rate. Short steps with screenshots for Garmin, Apple Watch and Amazfit.
+  h1: Getting started
+  lead: From sign-up to your first training with your client's heart rate live. No technical knowledge needed.
+  need_h: What you need
+  need:
+  - Your phone with a browser. There is nothing to install on it.
+  - Your client's Garmin, Apple Watch or Amazfit.
+  - An internet connection for you and your client.
+  toc: Steps
+  example: Example
+  start: Create an account
+  app_url: "https://app.watch.coach/registration/new"
+  steps:
+  - id: register
+    h: Create your coach account
+    p:
+    - Open app.watch.coach on your phone and tap “Create an account”.
+    - Continue with Google, or enter your name, email and a password (8+ characters). If you have a promo or invite code, add it.
+    cta: true
+    shots:
+    - src: register
+      cap: Sign-up form
+  - id: install
+    h: Your client installs the watch app
+    p:
+    - Open “Settings → App for clients” and pick your client's watch.
+    - For Apple Watch and Garmin it shows a QR code and a link you can show or send. The app is free for clients.
+    watches: true
+    shots:
+    - src: share-app
+      cap: App for clients
+  - id: connect
+    h: Connect the watch
+    p:
+    - Your client opens the app on the watch. It shows a QR code and 6 digits.
+    - Tap “Add client” at the top and point the camera at the QR code. Or tap “Enter 6-digit code instead” and type the digits.
+    example: Camera not working? Type the digits from the watch, for example 482 913. The code changes every 30 seconds, so use the one on the screen now.
+    shots:
+    - watch: garmin-pairing
+      cap: Garmin
+    - watch: apple-pairing
+      cap: Apple Watch
+    - watch: zepp-pairing
+      cap: Amazfit
+    - src: add-client
+      cap: Add client
+  - id: confirm
+    h: Your client accepts, you add a name
+    p:
+    - A request appears on the client's watch. They accept it within a minute. You see nothing without their consent.
+    - Type the client's name on the new card and tap “Save”.
+    - On Garmin and Apple Watch the training starts as soon as they accept. On Amazfit the watch only connects, and the training comes in the next step.
+    shots:
+    - src: waiting
+      cap: Waiting for the client to accept
+    - src: name
+      cap: Name your client
+    - watch: zepp-connected
+      cap: Amazfit connected
+  - id: train
+    h: Start a training
+    p:
+    - "Amazfit, first training: your client starts a workout on the watch and swipes to the WatchCoach assistant page. Once the watch is connected and named, the training appears on your side by itself."
+    - "Next trainings: your client opens the app on the watch (on Amazfit, starts a workout and swipes to the WatchCoach assistant page), and you tap “Start training” under “Clients”. No need to scan again."
+    example: "Amazfit: the page is added once. Pick a sport on the watch, open its settings, then Data Page → Add Page → WatchCoach assistant. The path varies by model."
+    shots:
+    - src: clients
+      cap: Your clients
+  - id: live
+    h: Watch it live
+    p:
+    - The client's card shows heart rate, effort zone and the other readings their watch sends.
+    - “Poke” makes the client's watch vibrate. It gets their attention without a word.
+    example: "Daniel is at 186 bpm and the card says “Too hard: zone 5, target 2–4”. Time for a rest."
+    shots:
+    - src: live
+      cap: Clients live
+    - watch: apple-poke-en
+      cap: A poke on the watch
+  - id: finish
+    h: End the training
+    p:
+    - Tap “End training” on the card. The workout is saved.
+    - Add what it was and a note for next time. You will see both when the client trains again.
+    example: "Type: “Legs”. Note: “Go easy on the left knee”."
+    shots:
+    - src: wrap-up
+      cap: After the training
+  - id: progress
+    h: Check progress and share the result
+    p:
+    - The client's page holds their workouts, progress and notes.
+    - Open a workout and tap “Share”. Send your client a link or make a picture for stories.
+    - The Free plan covers 1 client and the live view. History and progress come with PRO.
+    shots:
+    - src: client
+      cap: Client page
+    - src: workout
+      cap: Workout
+    - src: share
+      cap: Share
+  watches:
+  - name: Apple Watch
+    how: Open the link on the iPhone and tap Get, or search for “WatchCoach assistant” in the App Store on the watch.
+    req: watchOS 10 or later.
+    link: "https://apps.apple.com/app/watchcoach-assistant/id6834563959"
+    link_label: App Store
+  - name: Garmin
+    how: Open the link on the phone paired with the watch, tap Download and sync the watch.
+    req: The phone with Garmin Connect has to be nearby during the workout.
+    link: "https://apps.garmin.com/en-US/apps/249bf8d0-07b0-42e1-a43d-071b8b1078c6"
+    link_label: Connect IQ Store
+  - name: Amazfit
+    how: In the Zepp app on the phone, open the watch's app store, search for “WatchCoach assistant” and install it.
+    req: Zepp OS 3.6 or later. The phone with Zepp has to be nearby during the workout.
+  help_h: If something does not work
+  help:
+  - q: The code is not accepted
+    a: Make sure the app is open on the watch and showing a code. Type the code that is on the screen right now.
+  - q: The camera does not start
+    a: Allow the browser to use the camera, or enter the 6-digit code.
+  - q: The client did not accept in time
+    a: A request lasts about a minute. Send it again.
+  - q: The card says “Delayed” or “No connection”
+    a: Check the internet on the client's phone or watch. With Garmin and Amazfit the client's phone has to be nearby.
+  end_h: Ready to try?
+  end_p: Create an account and connect your first watch.
+  questions: Still have questions? Write to us

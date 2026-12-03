@@ -1,0 +1,24 @@
+{%- assign t = site.data[page.lang] -%}
+{%- assign g = t.guide -%}
+<section class="guide"><div class="wrap">
+<header class="g-head"><h1>{{ g.h1 | escape }}</h1><p class="g-lead">{{ g.lead | escape }}</p></header>
+<div class="g-top">
+<div class="g-card"><h2>{{ g.need_h | escape }}</h2><ul>{% for n in g.need %}<li>{{ n | escape }}</li>{% endfor %}</ul></div>
+<nav class="g-card" aria-label="{{ g.toc | escape }}"><h2>{{ g.toc | escape }}</h2><ol>{% for s in g.steps %}<li><a href="#{{ s.id }}">{{ s.h | escape }}</a></li>{% endfor %}</ol></nav>
+</div>
+{% for s in g.steps %}
+<article class="g-step" id="{{ s.id }}">
+<div class="g-text"><span class="step-n">{{ forloop.index }}</span><h2>{{ s.h | escape }}</h2>
+{% for para in s.p %}<p>{{ para | escape }}</p>
+{% endfor %}{% if s.example %}<p class="g-ex"><b>{{ g.example | escape }}.</b> {{ s.example | escape }}</p>
+{% endif %}{% if s.watches %}<ul class="g-watches">{% for w in g.watches %}<li><h3>{{ w.name | escape }}</h3><p>{{ w.how | escape }}</p><p class="g-req">{{ w.req | escape }}</p>{% if w.link %}<a href="{{ w.link }}">{{ w.link_label | escape }} →</a>{% endif %}</li>{% endfor %}</ul>
+{% endif %}{% if s.cta %}<a class="btn" href="{{ g.app_url }}">{{ g.start | escape }}</a>
+{% endif %}</div>
+<div class="g-shots">{% for x in s.shots %}{% if x.watch %}{% assign file = "/assets/guide/watch/" | append: x.watch | append: ".webp" %}<figure class="g-watch g-{{ x.watch }}">{% else %}{% assign file = "/assets/guide/" | append: page.lang | append: "/" | append: x.src | append: ".webp" %}<figure class="g-phone{% if x.src == 'waiting' or x.src == 'name' %} g-block{% endif %}">{% endif %}<a href="{{ file | relative_url }}"><img src="{{ file | relative_url }}" alt="{{ s.h | escape }}: {{ x.cap | escape }}" loading="lazy" decoding="async"></a><figcaption>{{ x.cap | escape }}</figcaption></figure>{% endfor %}</div>
+</article>
+{% endfor %}
+<div class="g-help"><h2>{{ g.help_h | escape }}</h2>
+{% for x in g.help %}<details><summary>{{ x.q | escape }}</summary><p>{{ x.a | escape }}</p></details>
+{% endfor %}<p class="g-mail"><a href="mailto:{{ site.email }}">{{ g.questions | escape }}: {{ site.email }}</a></p></div>
+<div class="g-end"><h2>{{ g.end_h | escape }}</h2><p>{{ g.end_p | escape }}</p><a class="btn lg" href="{{ g.app_url }}">{{ g.start | escape }}</a></div>
+</div></section>
