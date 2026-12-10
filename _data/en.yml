@@ -382,7 +382,7 @@ guide:
   other_path: "/uk/guide/"
   nav: Guide
   title: Getting started with watch.coach — a step-by-step guide for coaches
-  desc: From signing up at app.watch.coach to your first training with your client's live heart rate. Short steps with screenshots for Garmin, Apple Watch and Amazfit.
+  desc: From signing up at app.watch.coach to your first training with your client's live heart rate, with the client's card, age and weight, a training plan, rests and alerts. Short steps with screenshots for Garmin, Apple Watch and Amazfit.
   h1: Getting started
   lead: From sign-up to your first training with your client's heart rate live. No technical knowledge needed.
   need_h: What you need
@@ -398,17 +398,49 @@ guide:
   - id: register
     h: Create your coach account
     p:
-    - Open app.watch.coach on your phone and tap “Create an account”.
-    - Continue with Google, or enter your name, email and a password (8+ characters). If you have a promo or invite code, add it.
+    - Open app.watch.coach on your phone and tap “Create account”.
+    - Sign in with Google, or enter your name, email and a password (8 characters or more). If you have a promo or invite code, enter it.
     cta: true
     shots:
     - src: register
       cap: Sign-up form
+  - id: client
+    h: Add a client
+    p:
+    - Tap “Add client” at the top, type the name and tap “Create client”.
+    - No watch is needed for this. Connect it now or later, when the client is with you.
+    example: "Name: “Emma Clarke”. The card is ready, and you can add the age and a plan next."
+    shots:
+    - src: add-client
+      cap: Add client
+    - src: client-new
+      cap: No watch connected yet
+  - id: profile
+    h: Add the age and weight
+    p:
+    - On the client's card, open the “Profile” tab.
+    - Enter the age. It sets the maximum heart rate (220 − age), and the heart rate zones come from it. If you know the real maximum, type it in “Maximum heart rate”. Zones sent by the watch come first.
+    - Add a weight each time you weigh the client. Every entry is kept, so you see a chart over time. A wrong entry can be deleted.
+    example: "The client is 41: maximum 179 bpm, zone 3 starts at 126. Weight 69.9 → 68.6 kg in a month."
+    shots:
+    - src: profile
+      cap: Age and zones
+    - src: weight
+      cap: Weight over time
+  - id: plan
+    h: Build a training plan
+    p:
+    - On the “Plan” tab, tap “New day”. Name it and add exercises. Next to each exercise, pick the rest after it.
+    - Drag the exercises to change their order, and tap “Save”. A plan can have several days, such as “Leg day”, “Upper body” and “Intervals”.
+    example: "Leg day: Squat 4×8 (90 s rest), Romanian deadlift 3×10 (90 s), Bulgarian split squat 3×10 (60 s), Leg press 3×12 (60 s), Plank 3×45 s."
+    shots:
+    - src: plan
+      cap: A day of the plan
   - id: install
     h: Your client installs the watch app
     p:
     - Open “Settings → App for clients” and pick your client's watch.
-    - For Apple Watch and Garmin it shows a QR code and a link you can show or send. The app is free for clients.
+    - For Apple Watch and Garmin there is a QR code and a link to show or send. The app is free for clients.
     watches: true
     shots:
     - src: share-app
@@ -417,8 +449,9 @@ guide:
     h: Connect the watch
     p:
     - Your client opens the app on the watch. It shows a QR code and 6 digits.
-    - Tap “Add client” at the top and point the camera at the QR code. Or tap “Enter 6-digit code instead” and type the digits.
-    example: Camera not working? Type the digits from the watch, for example 482 913. The code changes every 30 seconds, so use the one on the screen now.
+    - On the client's card, tap “Connect watch” and point the camera at the QR code. Or tap “Enter 6-digit code instead” and type the digits.
+    - A watch is connected once. Next time there is no code to scan.
+    example: Camera not working? Type the digits from the watch, for example 482 913. The code changes every 30 seconds, so use the one on the screen right now.
     shots:
     - watch: garmin-pairing
       cap: Garmin
@@ -426,61 +459,80 @@ guide:
       cap: Apple Watch
     - watch: zepp-pairing
       cap: Amazfit
-    - src: add-client
-      cap: Add client
+    - src: connect
+      cap: Connect watch
   - id: confirm
-    h: Your client accepts, you add a name
+    h: Your client accepts
     p:
-    - A request appears on the client's watch. They accept it within a minute. You see nothing without their consent.
-    - Type the client's name on the new card and tap “Save”.
+    - A request appears on your client's watch. They accept it within a minute. Without their consent you see nothing.
+    - If you connected the watch without creating the client first (“Add client” → “Connect watch”), type the name on the new card and tap “Save”.
     - On Garmin and Apple Watch the training starts as soon as they accept. On Amazfit the watch only connects, and the training comes in the next step.
     shots:
     - src: waiting
-      cap: Waiting for the client to accept
+      cap: Waiting for your client to accept
+      block: true
     - src: name
-      cap: Name your client
+      cap: A name for a client without a card
+      block: true
     - watch: zepp-connected
       cap: Amazfit connected
   - id: train
     h: Start a training
     p:
-    - "Amazfit, first training: your client starts a workout on the watch and swipes to the WatchCoach assistant page. Once the watch is connected and named, the training appears on your side by itself."
-    - "Next trainings: your client opens the app on the watch (on Amazfit, starts a workout and swipes to the WatchCoach assistant page), and you tap “Start training” under “Clients”. No need to scan again."
-    example: "Amazfit: the page is added once. Pick a sport on the watch, open its settings, then Data Page → Add Page → WatchCoach assistant. The path varies by model."
+    - Your client opens the app on the watch, and you tap “Start training” under “Clients”.
+    - "Amazfit: your client opens WatchCoach assistant, and its workout screen waits until you tap “Start training”. The watch screen stays on during the training."
+    - On the live card, pick which day of the plan it is today. The first exercise starts right away.
+    example: "Amazfit, optional: to save the training in the watch's workout history and count strength sets, your client starts a workout on the watch and adds WatchCoach assistant to its data pages (sport settings → Data Page → Add Page → WatchCoach assistant). The path varies by model."
     shots:
     - src: clients
-      cap: Your clients
+      cap: Clients list
+    - src: live-day
+      cap: Which day is today?
   - id: live
-    h: Watch it live
+    h: Take your client through the plan
     p:
-    - The client's card shows heart rate, effort zone and the other readings their watch sends.
-    - “Poke” makes the client's watch vibrate. It gets their attention without a word.
-    example: "Daniel is at 186 bpm and the card says “Too hard: zone 5, target 2–4”. Time for a rest."
+    - The card shows the heart rate, the zone, a heart rate graph of the last 30 minutes and the exercise going on now.
+    - Tap “Next” when an exercise is done. The rest starts with a countdown, then the next exercise. The back arrow undoes a tap made by mistake.
+    - When a rest is over, the card shows a block with your client's heart rate and the peak of the last exercise. “Start” begins the next exercise.
+    - If the watch does not count sets itself, watch.coach estimates them from the heart rate and shows “Sets ≈N”.
+    - On Garmin and Apple Watch your client sees the current exercise on the watch, and a rest takes the whole screen with the next exercise.
+    example: "The rest after the bench press ended 45 seconds ago. Heart rate 149, the peak was 151. Next: Pull-ups 4×6."
     shots:
     - src: live
-      cap: Clients live
+      cap: An exercise of the plan
+    - src: rest-over
+      cap: Rest is over
+  - id: alerts
+    h: Alerts and Poke
+    p:
+    - The card warns you when the heart rate leaves your client's target zones (set them in “Profile”). When a rest is over or the heart rate leaves the zones, it plays a sound and the phone vibrates. You can turn this off in “Settings → App”.
+    - To get notifications while the dashboard is closed or in the background, turn on “Notifications on this device” in “Settings → App”. On iPhone, add watch.coach to the Home Screen first.
+    - The “Poke” button makes your client's watch vibrate. It gets their attention without a word.
+    example: "Daniel is at 186 bpm and the card says “Too hard: zone 5, target 2–4”. Time for a rest."
+    shots:
     - watch: apple-poke-en
-      cap: A poke on the watch
+      cap: Poke on the watch
   - id: finish
     h: End the training
     p:
-    - Tap “End training” on the card. The workout is saved.
-    - Add what it was and a note for next time. You will see both when the client trains again.
+    - Tap “End training” on the card. The training is saved with the exercises of the plan.
+    - Write down what it was and a note for next time. You will see them when your client comes back.
     example: "Type: “Legs”. Note: “Go easy on the left knee”."
     shots:
     - src: wrap-up
       cap: After the training
   - id: progress
-    h: Check progress and share the result
+    h: See progress and share the result
     p:
-    - The client's page holds their workouts, progress and notes.
-    - Open a workout and tap “Share”. Send your client a link or make a picture for stories.
-    - The Free plan covers 1 client and the live view. History and progress come with PRO.
+    - "The client's card has four tabs: “Overview” (advice and notes), “Plan”, “Progress” (workouts and charts) and “Profile”."
+    - On a workout's page, every exercise shows its time, average heart rate, peak, sets and rest.
+    - Tap “Share” to send your client a link or make a picture for stories.
+    - On the Free plan you get 1 client and the live view. History and progress come with PRO.
     shots:
     - src: client
-      cap: Client page
-    - src: workout
-      cap: Workout
+      cap: Client progress
+    - src: exercises
+      cap: Exercises of a workout
     - src: share
       cap: Share
   watches:
@@ -507,6 +559,10 @@ guide:
     a: A request lasts about a minute. Send it again.
   - q: The card says “Delayed” or “No connection”
     a: Check the internet on the client's phone or watch. With Garmin and Amazfit the client's phone has to be nearby.
+  - q: No notifications when the dashboard is closed
+    a: Turn on “Notifications on this device” in Settings → App and allow notifications for the site. On iPhone and iPad, add watch.coach to the Home Screen (Share → Add to Home Screen) and turn them on there.
+  - q: The sets are not counted
+    a: When the watch counts no sets, watch.coach estimates them from the heart rate, so the number is approximate (≈). On Amazfit, sets are counted only with the WatchCoach assistant data page added to the workout.
   end_h: Ready to try?
   end_p: Create an account and connect your first watch.
   questions: Still have questions? Write to us
