@@ -14,7 +14,7 @@
 {% endif %}{% if s.watches %}<ul class="g-watches">{% for w in g.watches %}<li><h3>{{ w.name | escape }}</h3><p>{{ w.how | escape }}</p><p class="g-req">{{ w.req | escape }}</p>{% if w.link %}<a href="{{ w.link }}">{{ w.link_label | escape }} →</a>{% endif %}</li>{% endfor %}</ul>
 {% endif %}{% if s.cta %}<a class="btn" href="{{ g.app_url }}">{{ g.start | escape }}</a>
 {% endif %}</div>
-<div class="g-shots">{% for x in s.shots %}{% if x.watch %}{% assign file = "/assets/guide/watch/" | append: x.watch | append: ".webp" %}<figure class="g-watch g-{{ x.watch }}">{% else %}{% assign file = "/assets/guide/" | append: page.lang | append: "/" | append: x.src | append: ".webp" %}<figure class="g-phone{% if x.src == 'waiting' or x.src == 'name' %} g-block{% endif %}">{% endif %}<a href="{{ file | relative_url }}"><img src="{{ file | relative_url }}" alt="{{ s.h | escape }}: {{ x.cap | escape }}" loading="lazy" decoding="async"></a><figcaption>{{ x.cap | escape }}</figcaption></figure>{% endfor %}</div>
+<div class="g-shots">{% for x in s.shots %}{% if x.watch %}{% assign file = "/assets/guide/watch/" | append: x.watch | append: ".webp" %}<figure class="g-watch g-{{ x.watch }}">{% else %}{% assign file = "/assets/guide/" | append: page.lang | append: "/" | append: x.src | append: ".webp" %}<figure class="g-phone{% if x.block %} g-block{% endif %}">{% endif %}<a href="{{ file | relative_url }}"><img src="{{ file | relative_url }}" alt="{{ s.h | escape }}: {{ x.cap | escape }}" loading="lazy" decoding="async"></a><figcaption>{{ x.cap | escape }}</figcaption></figure>{% endfor %}</div>
 </article>
 {% endfor %}
 <div class="g-help"><h2>{{ g.help_h | escape }}</h2>
